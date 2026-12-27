@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Madireddy Hima Venkata Sai Praneeth Reddy</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=saipraneeth1009&label=Profile%20views&color=0e75b6&style=flat" alt="saipraneeth1009" /> </p>
 
-- 🌱 I'm currently learning **Data Structures and Algorithms**
 - 📫 How to reach me **praneethmadireddy1409@gmail.com**
 
 
